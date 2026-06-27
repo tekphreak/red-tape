@@ -2,7 +2,7 @@
 
 A 2D top-down browser game set aboard a dilapidated futuristic space station. Dark, atmospheric, paranoid — inspired by *Routine* (Lunar Software).
 
-**[Play it](https://tekphreak.com/apps/red-tape/)** · Built by [@tekphreak](https://github.com/tekphreak)
+Built by [@tekphreak](https://github.com/tekphreak)
 
 ---
 
